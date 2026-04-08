@@ -1,0 +1,339 @@
+/* ================= RESET ================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+  transition: all 0.3s ease;
+}
+
+/* ================= BODY ================= */
+body {
+  background: linear-gradient(135deg, #e3f2fd, #fce4ec, #ede7f6, #e8f5e9);
+  min-height: 100vh;
+}
+
+/* ================= NAVBAR ================= */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background: rgba(255,255,255,0.6);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+}
+
+.navbar button {
+  background: #b3e5fc;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 20px;
+  margin-left: 10px;
+  cursor: pointer;
+}
+
+.navbar button:hover {
+  background: #81d4fa;
+  transform: scale(1.05);
+}
+
+/* ================= HERO ================= */
+.hero {
+  height: 75vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 40px;
+  color: #5c6bc0;
+}
+
+.hero p {
+  color: #7e57c2;
+}
+
+/* ================= BUTTON ================= */
+.btn {
+  padding: 12px 25px;
+  border-radius: 25px;
+  background: linear-gradient(to right, #f8bbd0, #b2dfdb);
+  text-decoration: none;
+  color: black;
+}
+
+.btn:hover {
+  transform: scale(1.1);
+}
+
+/* ================= GLASS ================= */
+.glass {
+  background: rgba(255,255,255,0.5);
+  backdrop-filter: blur(15px);
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+/* ================= FORM ================= */
+.form-container {
+  width: 320px;
+  margin: 50px auto;
+  padding: 25px;
+  border-radius: 20px;
+  background: rgba(255,255,255,0.6);
+  backdrop-filter: blur(15px);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.form-container input {
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  background: #f3e5f5;
+}
+
+.form-container input:focus {
+  background: white;
+  box-shadow: 0 0 10px rgba(173,216,230,0.5);
+}
+
+.form-container button {
+  padding: 10px;
+  border-radius: 20px;
+  border: none;
+  background: linear-gradient(to right, #ce93d8, #81d4fa);
+  cursor: pointer;
+}
+
+/* ================= LAYOUT ================= */
+.layout {
+  display: flex;
+}
+
+/* ================= SIDEBAR ================= */
+.sidebar {
+  width: 220px;
+  height: 100vh;
+  padding: 20px;
+  background: linear-gradient(to bottom, #b3e5fc, #e1bee7);
+  border-radius: 0 20px 20px 0;
+}
+
+.sidebar h3 {
+  margin-bottom: 20px;
+  color: #4a148c;
+}
+
+.sidebar ul li {
+  list-style: none;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.sidebar ul li:hover,
+.sidebar ul li.active {
+  background: rgba(255,255,255,0.6);
+  transform: translateX(5px);
+}
+
+/* ================= CONTENT ================= */
+.content {
+  flex: 1;
+  padding: 20px;
+}
+
+/* ================= TOPBAR ================= */
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.topbar input {
+  padding: 10px;
+  border-radius: 20px;
+  border: none;
+  width: 60%;
+  background: #e1f5fe;
+}
+
+/* ================= STATS ================= */
+.stats {
+  display: flex;
+  gap: 20px;
+}
+
+.box {
+  flex: 1;
+  padding: 20px;
+  border-radius: 20px;
+  text-align: center;
+  background: linear-gradient(to right, #f8bbd0, #c8e6c9);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.box:hover {
+  transform: translateY(-5px) scale(1.03);
+}
+
+/* ================= TASK INPUT ================= */
+.task-input {
+  margin-top: 20px;
+  display: flex;
+  gap: 10px;
+}
+
+.task-input input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 20px;
+  border: none;
+  background: #ede7f6;
+}
+
+.task-input button {
+  padding: 10px 15px;
+  border-radius: 20px;
+  border: none;
+  background: #b2dfdb;
+}
+
+/* ================= TASK CARD ================= */
+.task {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px;
+  margin-top: 10px;
+  border-radius: 15px;
+  background: rgba(255,255,255,0.8);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.task:hover {
+  transform: scale(1.02);
+  box-shadow: 0 8px 20px rgba(173,216,230,0.4);
+}
+
+.task.completed {
+  text-decoration: line-through;
+  opacity: 0.6;
+  background: #dcedc8;
+}
+
+.task button {
+  border: none;
+  background: #ffcdd2;
+  border-radius: 10px;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+/* ================= PROFILE ================= */
+.profile-container {
+  padding: 20px;
+}
+
+/* ================= SETTINGS ================= */
+.setting-item {
+  display: flex;
+  justify-content: space-between;
+  margin: 15px 0;
+  padding: 10px;
+  border-radius: 10px;
+  background: #f3e5f5;
+}
+
+/* ================= TOAST ================= */
+.toast {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #b2dfdb;
+  padding: 15px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* ================= GRADIENT TEXT ================= */
+.gradient-text {
+  background: linear-gradient(to right, #f8bbd0, #81d4fa);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* ================= CARD STACK ================= */
+.card-stack {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.card {
+  padding: 15px;
+  border-radius: 15px;
+  background: #f3e5f5;
+}
+
+/* ================= SECTIONS ================= */
+.section, .page {
+  display: none;
+}
+
+.section.active, .page.active {
+  display: block;
+}
+
+/* ================= FLOAT ANIMATION ================= */
+.float {
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%,100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+/* ================= DARK MODE ================= */
+body.dark {
+  background: #121212;
+  color: white;
+}
+
+body.dark .task {
+  background: #1e1e1e;
+}
+
+body.dark .sidebar {
+  background: #1e1e1e;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+  .layout {
+    flex-direction:column;
+  }
+
+  .sidebar {
+    width: 100%;
+    height: auto;
+    border-radius: 0;
+  }
+
+  .stats {
+    flex-direction:column;
+  }
+
+  .topbar input {
+    width: 100%;
+  }
+}

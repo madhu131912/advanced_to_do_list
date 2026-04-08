@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TaskFlow</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <h2 class="gradient-text">TaskFlow</h2>
+    <div>
+      <button onclick="showSection('home')">Home</button>
+      <button onclick="showSection('login')">Login</button>
+      <button onclick="showSection('signup')">Signup</button>
+      <button onclick="showSection('appSection')">App</button>
+    </div>
+  </nav>
+
+  <!-- HOME -->
+  <section id="home" class="section active">
+    <div class="hero">
+      <h1 class="float">Organize Your Life Beautifully 🌸</h1>
+      <p>Modern pastel productivity app</p>
+      <button class="btn" onclick="showSection('appSection')">Enter App →</button>
+    </div>
+
+    <div class="card-stack">
+      <div class="card">✔ Tasks</div>
+      <div class="card">✔ Productivity</div>
+      <div class="card">✔ Focus</div>
+    </div>
+  </section>
+
+  <!-- LOGIN -->
+  <section id="login" class="section">
+    <div class="form-container glass">
+      <h2>Welcome Back 💙</h2>
+
+      <input type="email" placeholder="Email">
+      <input type="password" placeholder="Password">
+
+      <button onclick="login()">Login</button>
+
+      <p>
+        Don't have account?
+        <span onclick="showSection('signup')" style="cursor:pointer;color:#6a5acd;">
+          Signup
+        </span>
+      </p>
+    </div>
+  </section>
+
+  <!-- SIGNUP -->
+  <section id="signup" class="section">
+    <div class="form-container glass">
+      <h2>Create Account 🌸</h2>
+
+      <input type="text" placeholder="Name">
+      <input type="email" placeholder="Email">
+      <input type="password" placeholder="Password">
+
+      <button onclick="signup()">Signup</button>
+
+      <p>
+        Already have account?
+        <span onclick="showSection('login')" style="cursor:pointer;color:#6a5acd;">
+          Login
+        </span>
+      </p>
+    </div>
+  </section>
+
+  <!-- APP SECTION -->
+  <section id="appSection" class="section">
+    <div class="layout">
+
+      <!-- SIDEBAR -->
+      <aside class="sidebar">
+        <h3>TaskFlow</h3>
+        <ul>
+          <li onclick="showPage('dashboard')" class="active">🏠 Dashboard</li>
+          <li onclick="showPage('profile')">👤 Profile</li>
+          <li onclick="showPage('settings')">⚙ Settings</li>
+        </ul>
+      </aside>
+
+      <!-- MAIN CONTENT -->
+      <div class="content">
+
+        <!-- DASHBOARD -->
+        <div id="dashboard" class="page active">
+          <div class="topbar">
+            <input type="text" placeholder="Search tasks..." onkeyup="searchTasks()">
+            <div class="gradient-text">👤 User</div>
+          </div>
+
+          <div class="stats">
+            <div class="box glass">Total: 0</div>
+            <div class="box glass">Done: 0</div>
+            <div class="box glass">Pending: 0</div>
+          </div>
+
+          <div style="margin-top:15px;">
+            <button onclick="displayTasks('all')">All</button>
+            <button onclick="displayTasks('completed')">Completed</button>
+            <button onclick="displayTasks('pending')">Pending</button>
+          </div>
+
+          <div class="task-input">
+            <input id="taskInput" placeholder="Add new task...">
+            <button onclick="addTask()">Add</button>
+          </div>
+
+          <div id="taskList"></div>
+        </div>
+
+        <!-- PROFILE -->
+        <div id="profile" class="page">
+          <div class="profile-container glass">
+            <h2>👤 Profile</h2>
+            <p><strong>Name:</strong> Madhu</p>
+            <p><strong>Email:</strong> madhu@email.com</p>
+            <p><strong>Role:</strong> Frontend Developer</p>
+          </div>
+        </div>
+
+        <!-- SETTINGS -->
+        <div id="settings" class="page">
+          <div class="glass" style="padding:20px;">
+            <h2>⚙ Settings</h2>
+
+            <div class="setting-item">
+              <label>🌙 Dark Mode</label>
+              <input type="checkbox" onclick="toggleDarkMode()">
+            </div>
+
+            <div class="setting-item">
+              <label>🔔 Notifications</label>
+              <input type="checkbox">
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+  <script src="server.js"></script>
+</body>
+</html>
